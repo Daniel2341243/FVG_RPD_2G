@@ -1,0 +1,16 @@
+fvg:
+  min_gap_pct: 0.05
+  max_gap_pct: 5.0
+  retest_penetration_pct: 25.0
+  c5_body_ratio: 1.0
+  max_age_bars: 50
+
+backtest:
+  initial_capital: 100000.0
+  max_positions: 5
+  position_size_pct: 5.0
+  stop_loss_pct: 2.0
+  take_profit_pct: 4.0
+  max_hold_bars: 390
+  slippage_pct: 0.02
+  commission_per_share: 0.0
